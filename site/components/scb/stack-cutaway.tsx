@@ -192,8 +192,8 @@ const deliverables = [
   },
   {
     num: "04",
-    name: "21 Test Vectors",
-    note: "Declarative JSON suite (SCB-01..21) split into scb.core + 6 capabilities.",
+    name: "22 Test Vectors",
+    note: "Declarative JSON suite (SCB-01..22) split into scb.core + 7 capabilities.",
   },
 ];
 
@@ -228,7 +228,7 @@ export const StackCutaway = () => (
           <span className="text-xs leading-4 opacity-75">What the specification defines</span>
         </div>
         <span className="font-mono text-[11px] leading-4 whitespace-nowrap opacity-75">
-          scb.core + 6 optional capabilities
+          scb.core + 7 optional capabilities
         </span>
       </div>
       <div className="grid divide-y divide-background-100/15 @[520px]:grid-cols-2 @[520px]:divide-x @[880px]:grid-cols-4 @[880px]:divide-y-0">
